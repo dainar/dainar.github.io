@@ -3,52 +3,79 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Meet Assistant</title>
+<title>Meet Assistant — official site</title>
+<meta name="description" content="Meet Assistant is a private scheduling tool for one-to-one tutoring sessions. Official home page, privacy policy and terms of service.">
+<meta name="application-name" content="Meet Assistant">
+<meta property="og:site_name" content="Meet Assistant">
+<meta property="og:title" content="Meet Assistant">
+<link rel="canonical" href="https://dainar.github.io/">
 <style>
   :root { color-scheme: light dark; }
   body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.65;
          color: #1b1f24; background: #fbfbfd; }
   @media (prefers-color-scheme: dark) { body { color: #e6e8eb; background: #0f1216; } a { color: #7aa7ff; } }
-  main { max-width: 720px; margin: 0 auto; padding: 64px 24px 96px; }
+  main { max-width: 720px; margin: 0 auto; padding: 56px 24px 96px; }
+  nav { display: flex; gap: 18px; flex-wrap: wrap; align-items: baseline; font-size: 15px; margin-bottom: 40px;
+        padding-bottom: 16px; border-bottom: 1px solid #e3e6ea; }
+  @media (prefers-color-scheme: dark) { nav { border-color: #232a33; } }
+  nav .spacer { flex: 1; }
   .mark { width: 56px; height: 56px; border-radius: 14px; display: flex; align-items: center; justify-content: center;
           background: linear-gradient(135deg, #4285f4, #0b2e6f); color: #fff; font-weight: 700; font-size: 26px;
-          letter-spacing: -1px; margin-bottom: 28px; }
-  h1 { font-size: 32px; margin: 0 0 8px; letter-spacing: -0.5px; }
-  .sub { color: #5c6570; margin: 0 0 36px; font-size: 17px; }
-  h2 { font-size: 18px; margin: 36px 0 8px; }
+          letter-spacing: -1px; margin-bottom: 24px; }
+  h1 { font-size: 34px; margin: 0 0 6px; letter-spacing: -0.5px; }
+  .official { font-size: 13px; text-transform: uppercase; letter-spacing: 1.2px; color: #5c6570; margin: 0 0 14px; }
+  .sub { color: #3d454e; margin: 0 0 36px; font-size: 17px; }
+  h2 { font-size: 18px; margin: 34px 0 8px; }
   ul { padding-left: 20px; }
   li { margin: 6px 0; }
-  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid #e3e6ea; font-size: 14px; color: #6b7480; }
+  .contact { margin-top: 40px; padding: 18px 20px; border-left: 3px solid #4285f4; background: rgba(66,133,244,.06); border-radius: 0 8px 8px 0; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #e3e6ea; font-size: 14px; color: #6b7480; }
   @media (prefers-color-scheme: dark) { footer { border-color: #232a33; } }
 </style>
 </head>
 <body>
 <main>
-  <div class="mark">MA</div>
-  <h1>Meet Assistant</h1>
-  <p class="sub">A private scheduling assistant that books one-to-one tutoring sessions and sends the calendar invitations for them.</p>
+  <nav>
+    <strong>Meet Assistant</strong>
+    <span class="spacer"></span>
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="mailto:d414ar@gmail.com">Contact</a>
+  </nav>
 
-  <h2>What it does</h2>
+  <div class="mark">MA</div>
+  <p class="official">Official site of the Meet Assistant application</p>
+  <h1>Meet Assistant</h1>
+  <p class="sub">Meet Assistant is a private scheduling assistant that books one-to-one tutoring sessions and sends the calendar invitations for them. It is operated by Adrian Gonzalez and used with his own students only.</p>
+
+  <h2>What Meet Assistant does</h2>
   <ul>
-    <li>Creates calendar events for scheduled tutoring sessions.</li>
+    <li>Creates Google Calendar events for scheduled tutoring sessions.</li>
     <li>Invites the student to the session with a video-call link.</li>
     <li>Emails a short recap of the previous session before the next one.</li>
   </ul>
 
-  <h2>Who it is for</h2>
-  <p>It is operated by a single tutor for his own students. It is not a public product and has no third-party users beyond the people he teaches.</p>
+  <h2>Who uses it</h2>
+  <p>Meet Assistant is operated by a single tutor for his own students. It is not a public product and has no users beyond the people he teaches.</p>
 
   <h2>Google Calendar access</h2>
-  <p>The application requests access to Google Calendar only to create, update and cancel the events it manages, and to read back those events to confirm they were scheduled correctly. It does not read calendars that belong to anyone else, and it does not share calendar data with third parties.</p>
+  <p>Meet Assistant requests access to Google Calendar only to create, update and cancel the events it manages, and to read back those events to confirm they were scheduled correctly. It does not access calendars belonging to anyone else and does not share calendar data with third parties.</p>
 
-  <h2>Documents</h2>
+  <h2>Legal documents</h2>
   <ul>
-    <li><a href="privacy.html">Privacy Policy</a></li>
-    <li><a href="terms.html">Terms of Service</a></li>
+    <li><a href="privacy.html">Privacy Policy for Meet Assistant</a></li>
+    <li><a href="terms.html">Terms of Service for Meet Assistant</a></li>
   </ul>
 
+  <div class="contact">
+    <strong>Contact</strong><br>
+    Adrian Gonzalez · <a href="mailto:d414ar@gmail.com">d414ar@gmail.com</a><br>
+    <span style="color:#6b7480;font-size:14px;">Site: dainar.github.io</span>
+  </div>
+
   <footer>
-    Operated by Adrian Gonzalez · <a href="mailto:d414ar@gmail.com">d414ar@gmail.com</a>
+    Meet Assistant · Operated by Adrian Gonzalez · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a>
   </footer>
 </main>
 </body>
